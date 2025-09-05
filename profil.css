@@ -1,0 +1,31 @@
+
+body.profile-page .intro {
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  background-color: #f2f2f2;
+}
+
+body.profile-page .foto {
+  width: 200px;
+  height: 250px;
+  background-color: #ddd;
+  margin-right: 30px;
+}
+.foto img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover; /* biar fotonya proporsional */
+  border-radius: 8px; /* opsional: sudut melengkung */
+}
+
+body.profile-page .deskripsi h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+body.profile-page .deskripsi p {
+  font-size: 16px;
+  font-family: 'Courier New', monospace;
+}
+
